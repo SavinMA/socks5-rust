@@ -1,6 +1,6 @@
 services:
   socks5-proxy:
-    build: .
+    image: ctok81/socks5-rust:latest
     container_name: tg-proxy
     restart: unless-stopped
     ports:

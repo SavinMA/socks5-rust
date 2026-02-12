@@ -33,13 +33,23 @@ The proxy will listen on `0.0.0.0:1080` (or the port from `PORT`).
 
 ## Docker
 
-Build and run:
+### Run from Docker Hub
+
+Image: [`ctok81/socks5-rust`](https://hub.docker.com/r/ctok81/socks5-rust)
 
 ```bash
-docker compose up -d --build
+docker compose up -d
 ```
 
-The host port is set via `PORT` in `.env` (default 1080).
+Uses the pre-built image from Docker Hub. The host port is set via `PORT` in `.env` (default 1080).
+
+### Build and run locally
+
+To build the image yourself:
+
+```bash
+docker compose -f docker-compose.build.yml up -d --build
+```
 
 ## License
 
