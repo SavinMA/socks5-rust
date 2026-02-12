@@ -1,0 +1,30 @@
+# Build output
+target
+debug
+
+# Git
+.git
+.gitignore
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# IDE and editor
+.idea
+.vscode
+*.rs.bk
+
+# Debug and misc
+*.pdb
+**/mutants.out*/
+
+# Docs (optional, remove if you need them in image)
+*.md
+!LICENSE
